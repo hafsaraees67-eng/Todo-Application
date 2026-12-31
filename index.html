@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-700 m-4">
+    <header>
+        <h1 class=" text-2xl font-semibold text-white">MY DAILY TASKS</h1>
+        <p class="text-white">Organize Your Day, one Task at a Time</p>
+    </header>
+    <main>
+     <section>
+        <div class="card-container grid grid-cols-3 gap-4 mt-4">
+            <div class="card bg-white rounded-lg p-2 transition duration-300 hover:ring-4 hover:shadow-xl hover:-translate-y-1">
+                <h2 class="text-blue-400 font-bold">05</h2>
+                <p class="text-gray-700">Total Tasks</p>
+            </div>
+             <div class="card bg-white rounded-lg p-2 transition duration-300 hover:ring-4 hover:shadow-xl hover:-translate-y-1">
+                <h2 class="text-yellow-600 font-bold">03</h2>
+                <p class="text-gray-700">Active</p>
+
+            </div>
+             <div class="card bg-white rounded-lg p-2 transition duration-300 hover:ring-4 hover:shadow-xl hover:-translate-y-1">
+                <h2 class="text-green-600 font-bold">02</h2>
+                <p class="text-gray-700">Completed</p>
+            </div>
+        </div>
+        <form class="bg-white rounded-lg p-2 mt-4">
+            <div>
+            <h2 class="mt-2 text-gray-700 font-bold text-xl">+ New Task</h2>
+            <input type="text" id="taskname" class="task w-full rounded-md border-2 border-gray-700 mb-2 p-1 hover:ring-2 hover:shadow-xl" placeholder="Enter Your Task Here..." required>
+            <textarea id="task-desc" class="w-full rounded-md border-2 border-gray-700 mb-2 p-1 hover:ring-2 hover:shadow-xl" rows="2" placeholder="Enter Task Description "></textarea>
+            <div class="flex justify-between items-center gap-4">
+            <input id="task-duedate" class="w-full rounded-md border-2 border-gray-700 mb-2 p-1 hover:ring-2 hover:shadow-xl" type="datetime-local" placeholder="Due Date">
+                <select class="w-full rounded-md border-2 border-gray-700 p-1">
+                <option value="">Select Priority</option>
+                <option value="High">High</option>
+                <option value="Medium">Medium</option>
+                <option value="Low">Low</option>
+                </select>
+            </div>
+            <button id="submit" class="bg-gray-700 text-white w-full p-2 mt-2 rounded-md font-bold transition duration-300 hover:bg-gray-800 hover:scale-105">Add Task</button> 
+            </div>
+        </form> 
+     </section>
+     <section>
+        <h2 class="mt-2 text-white font-bold text-xl">My Tasks</h2>
+        <div id="task-buttons" class="flex justify-between items-center gap-4">
+            <button id="all-btn" class="bg-blue-300 text-white w-full p-2 mt-2 rounded-md font-bold transition duration-300  hover:ring-2 hover:shadow-xl hover:scale-105">All</button> 
+            <button id="active-btn" class="bg-white text-gray-700 w-full p-2 mt-2 rounded-md font-bold transition duration-300  hover:ring-2 hover:shadow-xl hover:scale-105">Active</button> 
+            <button id="completed-btn" class="bg-white text-gray-700 w-full p-2 mt-2 rounded-md font-bold transition duration-300  hover:ring-2 hover:shadow-xl hover:scale-105">Completed</button> 
+        </div>
+     </section>
+     <section>
+        <h2 class="mt-4 text-white font-bold text-xl">Task List </h2>
+        <div class="mt-2 bg-white text-gray-800 rounded-md p-2 transition duration-300 hover:ring-4 hover:shadow-xl hover:-translate-x-1">
+            <div class="flex justify-between items-center">
+            <label class="flex justify-between items-center gap-2">
+            <input type="checkbox" checked>
+            <h3 class="font-semibold line-through text-gray-500">Complete UI/UX Assignment</h3>
+            </label>
+            <button class="bg-red-600 text-white rounded-lg p-1 transition duration-300 hover:shadow-xl hover:scale-105">High</button>
+            </div>
+            <div class="flex justify-between items-center">
+            <p>Due: 02 Jan 2027</p>
+            <span class="flex justify-between items-center gap-2">
+                <button type="button" class="transition duration-300 hover:shadow-xl hover:scale-105">✏️</button>
+                <button type="button" class="transition duration-300 hover:shadow-xl hover:scale-105">🗑️</button>
+            </span>
+            </div>
+        </div>
+
+        <div class="mt-2 bg-white text-gray-800 rounded-md p-2 transition duration-300 hover:ring-4 hover:shadow-xl hover:-translate-x-1">
+            <div class="flex justify-between items-center">
+            <label class="flex justify-between items-center gap-2">
+                <input type="checkbox" checked>
+            <h3 class="font-semibold line-through text-gray-500">Complete Digiskill Assignment</h3>
+            </label>
+            <button class="bg-red-600 text-white rounded-lg p-1 transition duration-300 hover:shadow-xl hover:scale-105">High</button>
+            </div>
+            <div class="flex justify-between items-center">
+            <p>Due: 02 Jan 2027</p>
+            <span class="flex justify-between items-center gap-2">
+                <button type="button" class="transition duration-300 hover:shadow-xl hover:scale-105">✏️</button>
+                <button type="button" class="transition duration-300 hover:shadow-xl hover:scale-105">🗑️</button>
+            </span>
+            </div>
+        </div>
+
+        <div class="mt-2 bg-white text-gray-800 rounded-md p-2 transition duration-300 hover:ring-4 hover:shadow-xl hover:-translate-x-1">
+            <div class="flex justify-between items-center">
+                 <label class="flex justify-between items-center gap-2">
+                <input type="checkbox">
+            <h3 class="font-semibold">Javascript Practice</h3>
+                 </label>
+            <button class="bg-orange-500 text-white rounded-lg p-1 transition duration-300 hover:shadow-xl hover:scale-105">Medium</button>
+            </div>
+            <div class="flex justify-between items-center">
+            <p>Due: 02 Jan 2027</p>
+            <span class="flex justify-between items-center gap-2">
+                <button type="button" class="transition duration-300 hover:shadow-xl hover:scale-105">✏️</button>
+                <button type="button" class="transition duration-300 hover:shadow-xl hover:scale-105">🗑️</button>
+            </span>
+            </div>
+        </div>
+
+        <div class="mt-2 bg-white text-gray-800 rounded-md p-2  transition duration-300 hover:ring-4 hover:shadow-xl hover:-translate-x-1">
+            <div class="flex justify-between items-center ">
+                 <label class="flex justify-between items-center gap-2">
+                <input type="checkbox">
+            <h3 class="font-semibold">Complete UI/UX Assignment</h3>
+                 </label>
+            <button class="bg-orange-500 text-white rounded-lg p-1 transition duration-300 hover:shadow-xl hover:scale-105">Medium</button>
+            </div>
+            <div class="flex justify-between items-center">
+            <p>Due: 02 Jan 2027</p>
+            <span class="flex justify-between items-center gap-2">
+                <button type="button" class="transition duration-300 hover:shadow-xl hover:scale-105">✏️</button>
+                <button type="button" class="transition duration-300 hover:shadow-xl hover:scale-105">🗑️</button>
+            </span>
+            </div>
+        </div>
+
+        <div class="mt-2 bg-white text-gray-800 rounded-md p-2  transition duration-300 hover:ring-4 hover:shadow-xl hover:-translate-x-1">
+            <div class="flex justify-between items-center">
+                 <label class="flex justify-between items-center gap-2">
+                <input type="checkbox">
+            <h3 class="font-semibold">Watch UI/UX Lectures</h3>
+                 </label>
+            <button class="bg-green-600 text-white rounded-lg p-1 transition duration-300 hover:shadow-xl hover:scale-105">Low</button>
+            </div>
+            <div class="flex justify-between items-center">
+            <p>Due: 02 Jan 2027</p>
+            <span class="flex justify-between items-center gap-2">
+                <button type="button" class="transition duration-300 hover:shadow-xl hover:scale-105">✏️</button>
+                <button type="button" class="transition duration-300 hover:shadow-xl hover:scale-105">🗑️</button>
+            </span>
+            </div>
+        </div>
+        
+     </section>
+    </main>
+    <footer>
+
+    </footer>
+    
+</body>
+</html>
